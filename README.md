@@ -1,5 +1,11 @@
 # ZK Chat: zero-knowledge, end-to-end encrypted chat
 
+[简体中文](README.zh-CN.md)
+
+## First-room test
+
+Run the local Worker (below), open two independent browser profiles, enter an agreed test room with a new shared password and compare safety numbers through a different trusted channel before sending nonsensitive text. Test an image/file and confirm both receive only the intended content. Join with a third fresh profile to confirm no historical messages; then exit and retry in the original room. If decryption fails, verify identical password and identity/safety numbers, secure context and websocket Origin. Never copy real private messages or passwords into test reports. The server sees metadata and served JavaScript is trusted; the design is not an audited anonymity guarantee.
+
 Anonymous, ephemeral group chat where the server is a **blind relay**. All key generation,
 encryption, decryption and signing happen in the browser with the Web Crypto API.
 The Cloudflare Worker + Durable Object only forwards ciphertext it cannot read, keeps
